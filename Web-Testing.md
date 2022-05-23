@@ -49,5 +49,5 @@ After running this command go to your preferred web browser, and go to https://l
 If you were able to complete this step, congratulations you were successfully able to setup pygbag and also able to test it out.
 
 Let's go to the next tutorial:
-* Next: Project Setup
+* Next: Templates
 * Previous: Installation
