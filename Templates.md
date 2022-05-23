@@ -16,6 +16,6 @@ replace template-name with the name you gave to the .tmpl file and running tht w
 Using the second approach would be better and also recommended, as in this approach, you can customize the template as per your choice and test out how would they look.(ps. the files are basically html files with internal styling and  internal javascript scripting)
 >NOTE: Almost all line are important, so please think a lot before deleting a line which might seem important, cause even one important line could break the whole thing
 
->Let's go to the next tutorial!!
+Let's go to the next chapter!!
 * Next: Project Setup
 * Previous: Web Testing
