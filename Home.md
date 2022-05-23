@@ -6,7 +6,7 @@ Hey there, Welcome to the Pygbag Wiki!
 * Web Testing
 * Templates
 * Project Setup
-* Bonus: Uploading your game on itch
+* Bonus: Uploading your game on itch.io
 * The End
 
 Let's start the tutorial
