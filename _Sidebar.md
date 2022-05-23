@@ -9,3 +9,7 @@
 * Templates
     * Using in-built templates
     * Using custom templates
+* Project Setup
+    * assets
+    * libraries
+    * code
