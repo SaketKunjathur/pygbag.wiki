@@ -17,6 +17,6 @@ This would install and upgrade pygbag onto your device
 > The following command would install the pygbag repository in your device, though if you want u can also run this command<br>`pip install pygbag --upgrade`<br>This would install as well as update it so as to get the most recent version of the library. But this command is less preferred as just in case
 the author forgets to publish the latest version of the library.
 
-Lets go to the next tutorial!!
+Let's go to the next tutorial!!
 * Next: Project Setup
 * Previous: Getting Started
