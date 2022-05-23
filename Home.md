@@ -3,7 +3,7 @@ Hey there, Welcome to the Pygbag Wiki!
 
 ### Chapters in this wiki
 * Installation
-* Project Setup
 * Web Testing
+* Project Setup
 * Templates
 * The End
