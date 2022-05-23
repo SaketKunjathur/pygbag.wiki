@@ -4,8 +4,8 @@ Hey there, Welcome to the Pygbag Wiki!
 ### Chapters in this wiki
 * Installation
 * Web Testing
-* Project Setup
 * Templates
+* Project Setup
 * Bonus: Uploading your game on itch
 * The End
 
