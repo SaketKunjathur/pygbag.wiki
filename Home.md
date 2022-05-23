@@ -10,4 +10,4 @@ Hey there, Welcome to the Pygbag Wiki!
 * The End
 
 Let's start the tutorial
-Next: Installation
+* Next: Installation
